@@ -1,0 +1,10 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+
+mental_rep_manu_*
+data_raw/
+.httr-oauth
+.DS_Store
+.quarto
